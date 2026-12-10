@@ -1,5 +1,5 @@
 // The background follows the visitor's time of day (the app's phases: morning 6–11, day 11–17,
-// evening 17–22, night), and the clock's hand shows their time.
+// evening 17–22, night).
 (function () {
   function phase(h) {
     if (h >= 6 && h < 11) return 'morning';
@@ -10,13 +10,7 @@
   // ?phase=morning|day|evening|night previews another time of day.
   var forced = (/[?&]phase=(morning|day|evening|night)\b/.exec(location.search) || [])[1];
   function tick() {
-    var d = new Date();
-    document.documentElement.setAttribute('data-phase', forced || phase(d.getHours()));
-    var hand = document.getElementById('hand');
-    if (hand) {
-      var deg = ((d.getHours() % 12) + d.getMinutes() / 60) * 30;
-      hand.style.transform = 'rotate(' + deg + 'deg)';
-    }
+    document.documentElement.setAttribute('data-phase', forced || phase(new Date().getHours()));
   }
   tick();
   setInterval(tick, 30000);
