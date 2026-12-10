@@ -9,11 +9,11 @@
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@500,700,900&display=swap">
 <link rel="stylesheet" href="../assets/site.css">
-<style>.blob { opacity: calc(var(--blob-opacity) * 0.6); }</style>
+<style>:root { --nf-opacity: calc(var(--nf-base) * 0.7); }</style>
 <script src="../assets/site.js" defer></script>
 </head>
 <body>
-<div class="backdrop" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="grain"></div></div>
+<div class="noise-field" aria-hidden="true"><div class="noise-field__blob noise-field__blob--one"></div><div class="noise-field__blob noise-field__blob--two"></div><div class="noise-field__texture"></div></div>
 <div class="wrap">
   <header class="top">
     <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="36" height="36">Planaday</a>
@@ -56,7 +56,7 @@
       <li><strong>Your account:</strong> your Google account's email address, name and account ID, so we know which backup is yours. We never see your Google password.</li>
       <li><strong>Your backup:</strong> your events, tasks, habits and settings, so they're kept safe and can be restored on a new phone. Your phone's calendar events are not included.</li>
       </ul>
-      <p>Backups are stored with <a href="https://supabase.com/privacy">Supabase</a>, our database provider. Data is encrypted in transit, and only your account can read your backup. We don't look at your plans except when you ask us to help with a problem.</p>
+      <p>Backups are stored with our cloud database provider. Data is encrypted in transit, and only your account can read your backup. We don't look at your plans except when you ask us to help with a problem.</p>
       <p><strong>Deleting it:</strong> you can delete your account and all backed-up data at any time in Planaday's settings, or by contacting us (below). It is removed from our database straight away, and from our provider's backups within 30 days. Signing out or deleting your account leaves the copy on your phone untouched.</p>
 
       <h2>Analytics<span class="tag">Coming</span></h2>
@@ -66,10 +66,10 @@
       <li>app version, device model, Android version, language and approximate country;</li>
       <li>a random identifier for your app installation (or your account ID, if you're signed in).</li>
       </ul>
-      <p>Analytics never includes what you write in Planaday: no event titles, notes, habit names or calendar events. The analytics provider will be named here when this arrives.</p>
+      <p>Analytics never includes what you write in Planaday: no event titles, notes, habit names or calendar events.</p>
 
       <h2>Purchases<span class="tag">Coming</span></h2>
-      <p>Planaday Pro is bought through Google Play, which handles your payment; we never see your card details. We use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to check which purchases belong to your app or account. RevenueCat receives the purchase details and a random app user ID.</p>
+      <p>Planaday Pro is bought through Google Play, which handles your payment; we never see your card details. We use a subscription management provider to check which purchases belong to your app or account. It receives the purchase details and a random app user ID.</p>
 
       <h2>Crash reports</h2>
       <p>If Planaday crashes or freezes, Android may send a crash report to Google, which we can see in Google Play Console. These reports contain technical details (device model, Android version, app version and the error), not your plans. You control this in your phone's settings.</p>
@@ -103,7 +103,6 @@
   </main>
 
   <footer class="bottom">
-    <p>Made with ❤️ in Pakistan 🇵🇰</p>
     <p><a href="../">Home</a> · <a href="mailto:humzasadiq92@gmail.com">humzasadiq92@gmail.com</a></p>
   </footer>
 </div>
