@@ -15,3 +15,11 @@
   tick();
   setInterval(tick, 30000);
 })();
+
+// No "Save image as…" menu on the site's images, and they can't be dragged out.
+document.addEventListener('contextmenu', function (e) {
+  if (e.target && e.target.closest && e.target.closest('img, .brand, .store, .by')) e.preventDefault();
+});
+document.addEventListener('dragstart', function (e) {
+  if (e.target && e.target.tagName === 'IMG') e.preventDefault();
+});

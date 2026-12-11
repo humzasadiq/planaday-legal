@@ -205,3 +205,13 @@ footer.bottom a { color: var(--ink-2); }
   .wrap:has(.hold) footer.bottom { padding: 16px 0 calc(20px + env(safe-area-inset-bottom)); }
   .wrap:has(.hold) .hold { padding: 16px 0; }
 }
+
+/* Images can't be dragged out, long-pressed ("Download image") or selected. Right-click is blocked in
+   site.js. (This stops casual saving only: a screenshot or the browser's dev tools still work.) */
+img {
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  pointer-events: none;
+}
