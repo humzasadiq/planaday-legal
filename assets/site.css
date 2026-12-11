@@ -162,6 +162,13 @@ footer.bottom a { color: var(--ink-2); }
 .store-small { font-size: 11px; font-weight: 700; letter-spacing: 0.06em; }
 .store-big { font-size: 22px; font-weight: 700; letter-spacing: -0.01em; }
 .hold .tagline { margin: -12px 0 0; font-size: clamp(17px, 2.2vw, 20px); font-weight: 500; line-height: 1.4; color: var(--ink-2); }
+.hold .by {
+  /* "An app by LeMON STUDIOS": quiet, under the store button, so Planaday stays the hero. */
+  display: inline-flex; align-items: center; gap: 8px; margin: -6px 0 0;
+  font-size: 14px; font-weight: 500; color: var(--ink-3);
+}
+.hold .by img { width: 24px; height: 24px; border-radius: 50%; box-shadow: var(--shadow); }
+.hold .by .studio { font-weight: 700; color: var(--ink-2); letter-spacing: 0.01em; }
 .hold h1 { margin: 0; font-size: clamp(56px, 12vw, 120px); line-height: 1; letter-spacing: -0.04em; font-weight: 900; }
 
 /* ── Privacy (a reading card over a quiet background) ── */
