@@ -25,10 +25,10 @@
     <article class="doc">
       <a class="back" href="../">← Planaday</a>
       <h1>Privacy Policy</h1>
-      <p class="date">Planaday for Android · Effective 12 December 2026</p>
+      <p class="date">Planaday for Android · Effective 13 December 2026</p>
 
       <div class="summary">
-      <p><strong>In short:</strong> Planaday works without signing in: you can use it as a guest, and your plans are stored on your phone. There are no ads. A few things send data to services we use: a small account record (a random ID, or your Google account if you sign in), cloud backup if you turn it on, feedback you send, and answers to in-app questions. This policy explains what goes where, and how to remove it.</p>
+      <p><strong>In short:</strong> Planaday works without signing in: you can use it as a guest, and your plans are stored on your phone. There are no ads. A few things send data to services we use: a small account record (a random ID, or your Google account if you sign in), cloud backup if you have Pro, purchase records if you buy Pro, feedback you send, and answers to in-app questions. This policy explains what goes where, and how to remove it.</p>
       </div>
 
       <p>This policy covers the Planaday app for Android ("Planaday"), made by LeMON STUDIOS ("we", "us"). Some features described here are still being built. They are marked <span class="tag" style="margin-left:2px">Coming</span>, and they work as described below once they reach the app. If we change how data is used in a way this policy doesn't already describe, we'll update the policy and its date first, and tell you in the app.</p>
@@ -52,7 +52,7 @@
       <p>The Weather clock face is optional. If you use it, you type the name of a place, and Planaday sends that name (to look the place up) and the place's rounded coordinates (to get its forecast) to <a href="https://open-meteo.com">Open-Meteo</a>, a free weather service. Planaday doesn't use your phone's GPS or location permission. Like any website, Open-Meteo's servers see your device's IP address; see <a href="https://open-meteo.com/en/terms">Open-Meteo's terms and privacy policy</a>. If you don't use the Weather face or remove the place, nothing is sent.</p>
 
       <h2>Your account</h2>
-      <p>When you first open Planaday, you choose to sign in with Google or to continue as a guest. Either way, Planaday creates an account with our cloud database provider, so your Pro status, feedback and backup can be linked to you. We never see your Google password.</p>
+      <p>When you first open Planaday, you choose to sign in with Google or to continue as a guest. Either way, Planaday creates an account with our cloud database provider (Google Firebase), so your Pro status, feedback and backup can be linked to you. We never see your Google password.</p>
       <ul>
       <li><strong>As a guest:</strong> a random account ID and a small record: that it's a guest account, the app version and build, that it's Android, and when you last opened the app. No name or email.</li>
       <li><strong>Signed in with Google:</strong> the same, plus your Google account's email address and name. We use your email to recognise early testers who get Pro as a thank-you.</li>
@@ -68,7 +68,7 @@
       </ul>
 
       <h2>Deleting your account</h2>
-      <p>You can delete your account and everything stored with it (account record, backup, feedback and answers) at any time in Planaday's settings, or by contacting us (see <a href="../delete-account/">how to delete your account</a>). It is removed from our database straight away, and from our provider's backups within 30 days. Signing out or deleting your account leaves the copy on your phone untouched.</p>
+      <p>You can delete your account and everything stored with it (account record, backup, feedback and answers) at any time in Planaday's settings, or by contacting us (see <a href="../delete-account/">how to delete your account</a>). It is removed from our database straight away, and from our provider's backups within 30 days. Signing out removes your plans and settings from the phone: with Pro they're in your backup and come back when you sign in again; without Pro they aren't backed up, and the app warns you first. Deleting your account leaves the copy on your phone untouched. Deleting your account doesn't cancel a Google Play subscription: cancel it in Google Play.</p>
 
       <h2>Analytics<span class="tag">Coming</span></h2>
       <p>To learn which features people use and where the app is slow or confusing, Planaday may send usage information to an analytics service. This includes:</p>
@@ -79,8 +79,8 @@
       </ul>
       <p>Analytics never includes what you write in Planaday: no event titles, notes, habit names or calendar events.</p>
 
-      <h2>Purchases<span class="tag">Coming</span></h2>
-      <p>Planaday Pro is bought through Google Play, which handles your payment; we never see your card details. We use a subscription management provider to check which purchases belong to your app or account. It receives the purchase details and a random app user ID.</p>
+      <h2>Purchases</h2>
+      <p>Planaday Pro is bought through Google Play with a Google account, and Google Play handles the payment: we never see your card details. We use <a href="https://www.revenuecat.com/privacy">RevenueCat</a> to check which purchases belong to which account. It receives the purchase details from Google Play (the product, price, currency, date and purchase status) and your Planaday account ID, so Pro follows your account to a new phone. It doesn't receive your plans, your name or email, or any advertising or device identifiers. Whether your account has Pro is also remembered on your phone.</p>
 
       <h2>Crash reports</h2>
       <p>If Planaday crashes or freezes, Android may send a crash report to Google, which we can see in Google Play Console. These reports contain technical details (device model, Android version, app version and the error), not your plans. You control this in your phone's settings.</p>
